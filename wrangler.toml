@@ -12,5 +12,5 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "socialvideo-ads-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "e74b98db-8169-453f-aaad-2abc271a886f"
 migrations_dir = "migrations"
